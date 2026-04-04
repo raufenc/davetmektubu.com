@@ -3173,6 +3173,7 @@ function updateSEO(){
 readHash();
 applyTheme();
 render();
+if(location.hash) window.scrollTo(0,0);
 
 // Her render sonrası scroll reveal + SEO
 const origRender=render;
